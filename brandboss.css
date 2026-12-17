@@ -10,7 +10,7 @@
 
 :root{
   /* LES DEUX ROSES — à remplacer par la couleur exacte envoyée par Martin */
-  --rose:#E8A3C0;       --rose-rgb:232 163 192;   /* rose clair : mots en couleur, boutons */
+  --rose:#E986AE;       --rose-rgb:233 134 174;   /* rose clair : mots en couleur, boutons */
   --rose-fonce:#8C5C72; --rose-fonce-rgb:140 92 114; /* vieux rose : « The Brand Boss » */
 
   --bg:#0a0a0a; --card:#111011; --card-2:#161415; --line:#2a2628;
