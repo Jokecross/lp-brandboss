@@ -25,11 +25,10 @@ var SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYm
 var SOURCE = 'brand-boss';
 
 /* La vidéo de présentation (verticale 9:16) et son image d'attente.
-   [À FOURNIR : la VSL de Camélia] Déposer le MP4 dans videos/ (ex.
-   videos/vsl-brandboss-01.mp4) et l'affiche dans img/, puis les nommer ici.
+   VSL de Camélia reçue le 17/12/2026 (Drive), réduite en 720x1280.
    Vide = cadre « Vidéo bientôt disponible ».
    Nouvelle vidéo = nouveau nom de fichier (cache de 7 jours). */
-var VSL = { fichier: '', affiche: '' };
+var VSL = { fichier: 'videos/vsl-brandboss-01.mp4', affiche: 'img/vsl-affiche-01.jpg' };
 
 /* Témoignages vidéo : nombre de clips déposés dans videos/temoins/
    (clip-01.mp4, clip-02.mp4…) avec leur affiche dans img/temoins/
