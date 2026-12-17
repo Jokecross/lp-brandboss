@@ -501,3 +501,13 @@ h1.d{font-weight:900;text-transform:uppercase;letter-spacing:-.02em;line-height:
 @media (max-width:760px){.coach{grid-template-columns:1fr}.coach-photo{max-width:300px;width:100%;margin:0 auto}}
 
 .piege h2.d{font-size:clamp(30px,4.2vw,46px)}
+
+/* Héros : deux lignes fixes, jamais coupées au hasard. La taille suit la
+   largeur de l'écran pour que « Lance ta marque » tienne toujours sur une ligne. */
+.titre-bb .l,.chapo-bb .l{display:block;white-space:nowrap}
+.hero h1.titre-bb{font-size:clamp(30px,8.6vw,88px);line-height:1.02;letter-spacing:-.025em}
+.hero .chapo-bb{font-size:clamp(15px,4.1vw,19px);line-height:1.6}
+/* Légende de la vidéo : une seule ligne sur téléphone. */
+.etiquette{white-space:nowrap}
+@media(max-width:600px){.etiquette{font-size:11px;letter-spacing:.12em;gap:10px}.etiquette::before,.etiquette::after{width:18px}}
+@media(max-width:380px){.etiquette::before,.etiquette::after{display:none}}
