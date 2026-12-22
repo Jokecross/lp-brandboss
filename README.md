@@ -9,7 +9,7 @@ Page statique sans build (HTML + CSS + JS), même mécanique que la page de L'In
 - `page.js` / `merci.js` — comportement
 
 Parcours : bouton → fenêtre (prénom, e-mail, WhatsApp, case, code promo) → lead dans Supabase
-(`source = 'brand-boss'`, opt-in) → paiement Whop intégré (19,99 €, `metadata.lead_id`) → `merci.html?lead=…`
+(`source = 'brand-boss'`, opt-in) → paiement Whop intégré (4,99 €, `metadata.lead_id`) → `merci.html?lead=…`
 (« Un coach va t'appeler très vite », pas de calendrier). Le payé tombe dans les Leads du jour de l'équipe The Brand Boss.
 Visites comptées pour l'onglet Sources (`visite_compter`, `p_equipe: 'brandboss'`) ; liens courts `/nom` = `?ref=nom`.
 
